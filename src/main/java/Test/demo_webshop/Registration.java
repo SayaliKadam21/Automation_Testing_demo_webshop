@@ -34,7 +34,7 @@ public class Registration extends setup {
 		Thread.sleep(1000);
 		driver.navigate().back();	
 		driver.findElement(By.xpath("//input[@value='Log in']")).click();
-		
+		driver.quit();
     }
 
    
